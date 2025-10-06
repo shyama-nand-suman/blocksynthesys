@@ -1,0 +1,214 @@
+ /* Navbar link styling */
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: black;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #0d6efd;
+    }
+
+    /* Dropdown menu default style */
+    .dropdown-menu {
+      background-color: #fff;
+      border-radius: 6px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Dropdown items */
+    .dropdown-item {
+      color: #212529;
+      font-weight: 500;
+    }
+
+    /* Hover / focus state */
+    .dropdown-item:hover,
+    .dropdown-item:focus {
+      background-color: #f8f9fa; /* light gray */
+      color: #0d6efd; /* Bootstrap blue */
+    }
+
+    /* Get Started button */
+    .btn-get-started {
+      background-color: #0d6efd;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.3s ease;
+    }
+
+    /* Hover par upar uthna */
+    .btn-get-started:hover {
+      background-color: #084298;
+      transform: translateY(-4px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+
+
+     .hero-section {
+      position: relative;
+      background: url('/IMAGE/Unlock-Real-World-scaled.webp') no-repeat center center/cover;
+      min-height: 100vh; /* full screen height */
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0,0,0,0.5); /* dark overlay for readability */
+    }
+
+    .content-wrap {
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn-hero {
+      background-color: #0d6efd;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-hero:hover {
+      background-color: #084298;
+      transform: translateY(-3px);
+    }
+ 
+
+     .highlight{
+      color: aqua;
+    }
+ 
+.carousel-item {
+  height: 100vh; /* full screen height */
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;   /* crop karega */
+  object-position: center; /* beech ka hissa focus karega */
+   transition: transform 1s ease-in-out;
+}
+
+.carousel-caption-custom {
+  position: absolute;
+  top: 50%;          /* vertical center */
+  left: 16%;          /* move inside from left */
+  transform: translateY(-50%);
+  max-width: 600px;  /* keep text contained */
+  z-index: 2;        /* show above image */
+}
+
+
+.btn-hero {
+  background: #337ee0;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.btn-get-started {
+  background: linear-gradient(45deg, #a80bc7, #00bcd4);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.btn-get-started:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+
+
+/* responsive page */
+
+
+
+
+/* Make carousel images responsive */
+.carousel-item img {
+  object-fit: cover;
+  height: 100vh; /* full screen height for large devices */
+}
+
+@media (max-width: 992px) {
+  .carousel-item img {
+    height: 70vh; /* tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 60vh; /* mobile landscape */
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: 50vh; /* small phones */
+  }
+}
+
+/* Caption responsiveness */
+.carousel-caption-custom {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  max-width: 90%;
+}
+
+.carousel-caption-custom h1 {
+  font-size: 2.5rem;
+}
+
+.carousel-caption-custom p {
+  font-size: 1rem;
+}
+
+.carousel-caption-custom ul {
+  font-size: 0.9rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+/* Button styling */
+.btn-hero {
+  background: #ff6600;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: #fff;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #e65c00;
+}
+
+
+ 
